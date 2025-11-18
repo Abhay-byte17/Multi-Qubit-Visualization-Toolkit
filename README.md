@@ -107,5 +107,6 @@ qubit-visualization-toolkit/
 
 ## License
 
-This is an educational tool for learning quantum computing concepts.
+This is an educational tool for learning quantum computing concepts
+
 
